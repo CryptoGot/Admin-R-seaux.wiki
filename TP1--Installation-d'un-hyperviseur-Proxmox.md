@@ -46,7 +46,7 @@ Tapez **mstsc** et appuyez sur Entrée.
 2. **Accès à Proxmox via le navigateur :**
 - Depuis la machine à distance sur laquelle vous vous êtes connecté, ouvrez un navigateur web.
 - Entrez l'URL suivante pour accéder à l'interface de gestion de Proxmox : https://172.16.0.41:8006.
--Connectez-vous à l'interface avec les identifiants suivants :
+- Connectez-vous à l'interface avec les identifiants suivants :
 Login : root
 Mot de passe : Test1234 (ou le mot de passe que vous avez défini précédemment).
 3. **Accès à la console Proxmox :**
