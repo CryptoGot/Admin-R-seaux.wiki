@@ -62,4 +62,6 @@ Une fois connecté à Proxmox, vous devrez configurer un Linux Bridge pour perme
 - Cliquez sur Create et sélectionnez Linux Bridge.
 - Associez le bridge à l'interface réseau principale.
 - Appliquez la configuration.
+5. Vérification de la configuration du bridge :
+- Après avoir créé le bridge, vérifiez qu'il est bien actif et configuré avec l'adresse IP correcte
 ![10](https://github.com/user-attachments/assets/20d18991-1abe-4456-8dd8-5759e5a7bc69)
