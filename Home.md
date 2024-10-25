@@ -34,5 +34,8 @@ Lisez attentivement les instructions écrites sur la page, définissez le mot de
 ![2_1](https://github.com/user-attachments/assets/4c794b7b-333e-4bf2-9a04-4919ad98c208)
 Une fois les informations bien vérifiées, appuyez sur le bouton Next.
 6. **Sur la page Summary :** Vérifiez que toutes les informations sont correctes (disque sélectionné, pays, fuseau horaire, disposition du clavier, interface réseau, IP, passerelle et DNS).
+Vous pouvez appuyer sur le bouton Install
 ![5_1](https://github.com/user-attachments/assets/77b8ea37-2451-4db3-8850-2ad0ebc86f2d)
+Vous pouvez ignorer l’avertissement d’espace faible.
+Ensuite, attendez que l’installation de Proxmox se termine.
 
