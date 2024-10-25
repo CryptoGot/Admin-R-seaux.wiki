@@ -121,5 +121,5 @@ Dans cette documentation, nous avons détaillé les étapes nécessaires à l'in
 2. La configuration du réseau avec la création de Linux Bridges, permettant aux machines virtuelles de communiquer.
 3. La gestion des disques avec ZFS, en configurant un système de stockage en RAID 1 pour assurer la redondance et la sécurité des données.
 4. La création et la configuration de machines virtuelles.
-5. La mise en place des firewalls.
+5. La mise en place des firewalls.  
 Cette documentation vous a guidé à travers la mise en place d'une infrastructure virtuelle fonctionnelle et sécurisée
