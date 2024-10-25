@@ -38,4 +38,28 @@ Vous pouvez appuyer sur le bouton Install
 ![5_1](https://github.com/user-attachments/assets/77b8ea37-2451-4db3-8850-2ad0ebc86f2d)
 Vous pouvez ignorer l’avertissement d’espace faible.
 Ensuite, attendez que l’installation de Proxmox se termine.
-
+# Configuration du Réseau: 
+Une fois Proxmox installé, il est nécessaire de se connecter à distance sur une machine du réseau local (LAN) du laboratoire. Suivez les étapes ci-dessous
+1. Depuis une machine EPHEC, **ouvrez l'application Bureau à distance**:
+Appuyez sur les touches Windows + R pour ouvrir la boîte de dialogue Exécuter.
+Tapez **mstsc** et appuyez sur Entrée.
+![7](https://github.com/user-attachments/assets/c4da44a5-5860-4b99-92fd-30d616ecb851)
+2. **Accès à Proxmox via le navigateur :**
+- Depuis la machine à distance sur laquelle vous vous êtes connecté, ouvrez un navigateur web.
+- Entrez l'URL suivante pour accéder à l'interface de gestion de Proxmox : https://172.16.0.41:8006.
+-Connectez-vous à l'interface avec les identifiants suivants :
+Login : root
+Mot de passe : Test1234 (ou le mot de passe que vous avez défini précédemment).
+3. **Accès à la console Proxmox :**
+- Une fois connecté à l'interface web de Proxmox, accédez à l'onglet Console de votre serveur.
+- Dans la console, connectez-vous avec les mêmes identifiants :
+Login : root
+Mot de passe : Test1234.
+![8](https://github.com/user-attachments/assets/401abf75-dfa3-426d-b2a0-d8dcbee3143f)
+4. **Création des Linux Bridges :**
+Une fois connecté à Proxmox, vous devrez configurer un Linux Bridge pour permettre la gestion réseau des machines virtuelles :
+- Allez dans System > Network dans le menu latéral.
+- Cliquez sur Create et sélectionnez Linux Bridge.
+- Associez le bridge à l'interface réseau principale.
+- Appliquez la configuration.
+![10](https://github.com/user-attachments/assets/20d18991-1abe-4456-8dd8-5759e5a7bc69)
