@@ -83,4 +83,29 @@ Pour configurer le stockage de vos VMs en utilisant ZFS
 ![13](https://github.com/user-attachments/assets/b8433641-9b7a-4e12-9466-930d1be12f29)
 3. Une fois l'URL entrée, **cliquez sur Download**
 ![14](https://github.com/user-attachments/assets/21e014d2-581c-4c85-a99a-d6d5b505515d)
-
+# Création des Machines Virtuelles : 
+Nous allons créer trois machines virtuelles (VMs), chacune avec des configurations spécifiques pour se connecter à différents réseaux.
+1. **Création des trois VMs :**
+- Accédez à l'onglet "Create VM"
+**VM1 :**
+Taille du disque : **5 Go**
+Connexion au réseau : **vmbr1** 
+**VM2 :**
+Taille du disque : **5 Go**
+Connexion au réseau : **vmbr2**
+**VM3 (Router) :**
+Taille du disque : **4.5 Go**
+Connexion aux réseaux : **vmbr1 et vmbr2**
+![15](https://github.com/user-attachments/assets/a76cf27a-f2dc-4f4c-9519-0b05d8b3f86f)
+2. **Configuration des interfaces réseau :**
+Une fois les VMs créées, vous devez configurer leurs interfaces réseau :
+**VM1 :**
+Accédez à l'onglet Hardware de la **VM1.**
+Ajoutez un adaptateur réseau et connectez le **à vmbr1.**
+**VM2 :**
+Accédez à l'onglet Hardware de la **VM2.**
+Ajoutez un adaptateur réseau et connectez le **à vmbr2.**
+**VM3 (Router) :**
+Accédez à l'onglet Hardware de la **VM3.**
+Ajoutez deux adaptateurs réseau : **le vmbr1 et le vmbr2**
+![16](https://github.com/user-attachments/assets/10dd479e-8e9e-483b-b8e5-65cd
