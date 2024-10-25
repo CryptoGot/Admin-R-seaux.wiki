@@ -80,6 +80,7 @@ Pour configurer le stockage de vos VMs en utilisant ZFS
 1. **Allez dans l'onglet ISO Images**
 2. **Télécharger une image Linux :**
 - Cliquez sur Download from URL et entrez l'URL suivante (https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-12.7.0-amd64-netinst.iso)
-3. Une fois l'URL entrée, **cliquez sur Download**
 ![13](https://github.com/user-attachments/assets/b8433641-9b7a-4e12-9466-930d1be12f29)
+3. Une fois l'URL entrée, **cliquez sur Download**
+![14](https://github.com/user-attachments/assets/21e014d2-581c-4c85-a99a-d6d5b505515d)
 
