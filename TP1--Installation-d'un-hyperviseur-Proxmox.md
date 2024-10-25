@@ -115,6 +115,7 @@ Une fois les VMs créées, vous devez configurer leurs interfaces réseau :
 - Sélectionnez la VM dans l'interface de Proxmox.
 - Allez dans l'onglet Options.
 - Activez l'option Firewall pour la VM.
+![17](https://github.com/user-attachments/assets/b8689e37-2dce-4177-b73c-17eb0316d45f)
 # Conclusion:
 Dans cette documentation, nous avons détaillé les étapes nécessaires à l'installation et à la configuration de Proxmox. Les points principaux abordés incluent :
 1. L'installation et la connexion à Proxmox via une interface web.
