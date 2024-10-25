@@ -109,6 +109,7 @@ Une fois les VMs créées, vous devez configurer leurs interfaces réseau :
 3. **VM3 (Router) :**
 - Accédez à l'onglet Hardware de la **VM3.**
 - Ajoutez deux adaptateurs réseau : **le vmbr1 et le vmbr2**
+![16](https://github.com/user-attachments/assets/be119f1f-de68-46d5-891a-289931b28902)
 # Mise en place des Firewalls:
 1. **Activer le firewall pour une VM spécifique :**
 - Sélectionnez la VM dans l'interface de Proxmox.
