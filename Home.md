@@ -3,7 +3,7 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
 # Table des matières
 1. [Introduction](#introduction)
 2. [Table des matières](#table-des-matières)
-3. [Prérequis](#prérequis)
+3. [Objectifs](#objectifs)
 4. [Installation et Connexion à Proxmox](#installation-et-connexion-à-proxmox)
 5. [Configuration du Réseau](#configuration-du-réseau)
    - [Création des ponts réseau (Linux Bridges)](#création-des-ponts-réseau-linux-bridges)
@@ -12,3 +12,9 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
    - [Configuration du Routeur Virtuel](#configuration-du-routeur-virtuel)
 8. [Mise en place des Firewalls](#mise-en-place-des-firewalls)
 9. [Conclusion](#conclusion)
+ #Objectifs:
+- **Installer et configurer l'hyperviseur Proxmox** sur un serveur dédié.
+- **Configurer le réseau virtuel** en créant des ponts (Linux Bridges) pour permettre la communication entre les machines virtuelles
+- **Gérer le stockage avec ZFS**, en créant un système de fichiers pour une meilleure gestion et redondance des données.
+- **Créer et configurer des machines virtuelles (VMs)** avec des paramètres réseau spécifiques.
+- **Mettre en place des firewalls** pour sécuriser les échanges entre vos VMs.
