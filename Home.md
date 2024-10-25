@@ -28,4 +28,4 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
 - IP Address (CIDR) : Attribuez une adresse IP (**172.16.0.GID/24**).
 - Gateway : Saisissez l'adresse IP de la passerelle (**172.16.0.1**).
 - DNS Server : Indiquez l'adresse du serveur DNS (**1.1.1.1**).
-![Configuration réseau Proxmox](Images/2_1.jpg)
+![Configuration réseau Proxmox](images/2_1.jpg)
