@@ -6,10 +6,8 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
 3. [Objectifs](#objectifs)
 4. [Installation et Connexion à Proxmox](#installation-et-connexion-à-proxmox)
 5. [Configuration du Réseau](#configuration-du-réseau)
-   - [Création des ponts réseau (Linux Bridges)](#création-des-ponts-réseau-linux-bridges)
 6. [Gestion des Disques avec ZFS](#gestion-des-disques-avec-zfs)
 7. [Création des Machines Virtuelles](#création-des-machines-virtuelles)
-   - [Configuration du Routeur Virtuel](#configuration-du-routeur-virtuel)
 8. [Mise en place des Firewalls](#mise-en-place-des-firewalls)
 9. [Conclusion](#conclusion)
 # Objectifs:
@@ -62,6 +60,20 @@ Une fois connecté à Proxmox, vous devrez configurer un Linux Bridge pour perme
 - Cliquez sur Create et sélectionnez Linux Bridge.
 - Associez le bridge à l'interface réseau principale.
 - Appliquez la configuration.
-5. Vérification de la configuration du bridge :
+5. **Vérification de la configuration du bridge :**
 - Après avoir créé le bridge, vérifiez qu'il est bien actif et configuré avec l'adresse IP correcte
 ![10](https://github.com/user-attachments/assets/20d18991-1abe-4456-8dd8-5759e5a7bc69)
+# Gestion des Disques avec ZFS :
+Pour configurer le stockage de vos VMs en utilisant ZFS 
+1. **Allez dans l'onglet "Disks" -> "ZFS" :**
+- Sélectionnez l'onglet ZFS dans l'interface Proxmox.
+- Cliquez sur Create pour créer un volume ZFS.
+2. **Configurer le RAID 1 :**
+- Sélectionnez les deux disques disponibles (comme dans l'image) pour créer un volume en miroir.
+- Laissez les options de compression par défaut sur On et configurez l'ashift à 12.
+- Donnez un nom à votre volume ZFS.
+3. Valider la création :
+- Cliquez sur Create.
+![12](https://github.com/user-attachments/assets/cbb02841-614a-4f71-966f-2b9fa140f748)
+
+
