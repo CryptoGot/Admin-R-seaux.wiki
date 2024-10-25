@@ -83,7 +83,7 @@ Pour configurer le stockage de vos VMs en utilisant ZFS
 ![13](https://github.com/user-attachments/assets/b8433641-9b7a-4e12-9466-930d1be12f29)
 3. Une fois l'URL entrée, **cliquez sur Download**
 ![14](https://github.com/user-attachments/assets/21e014d2-581c-4c85-a99a-d6d5b505515d)
-# Création des Machines Virtuelles : 
+# Création des Machines Virtuelles: 
 Nous allons créer trois machines virtuelles (VMs), chacune avec des configurations spécifiques pour se connecter à différents réseaux.
 ## **Création des trois VMs:**
 - Accédez à l'onglet "Create VM"
