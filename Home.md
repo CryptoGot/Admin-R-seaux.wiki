@@ -23,9 +23,13 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
 2. Une fois sur le site, entrez vos identifiants de connexion : nom d’utilisateur **stuGID** et mot de passe **Test1234**. Remplacez GID par le numéro de votre groupe. Vous pourrez changer votre mot de passe une fois connecté.
 3. Lancez l’installation de Proxmox sur le serveur en sélectionnant l'option Install Proxmox VE (graphical).
 4. Sur la page Management Network Configuration : 
-- Management Interface : Sélectionnez l'interface réseau (ex. enp6s18) à utiliser pour gérer le serveur Proxmox.
+- Management Interface : Sélectionnez l'interface réseau correspondant à l'adresse MAC de votre bridge LAN (vous trouverez cette adresse MAC dans la section Hardware, au niveau des Network).
+![3_1](https://github.com/user-attachments/assets/be7a7d06-1192-412f-8ab6-7ea4f2ebb47c)
 - Hostname (FQDN) : Définissez le nom d'hôte (**hyp-stu-GID1.ephec.lab**).
 - IP Address (CIDR) : Attribuez une adresse IP (**172.16.0.GID/24**).
 - Gateway : Saisissez l'adresse IP de la passerelle (**172.16.0.1**).
 - DNS Server : Indiquez l'adresse du serveur DNS (**1.1.1.1**).
 ![2_1](https://github.com/user-attachments/assets/4c794b7b-333e-4bf2-9a04-4919ad98c208)
+Une fois les informations bien vérifiées appuyez sur le bouton next
+5. Sur la page Summary: Vérifiez que toutes les informations sont correctes (disque sélectionné, pays, fuseau horaire, disposition du clavier, interface réseau, IP, passerelle, et DNS.)
+
