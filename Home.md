@@ -88,24 +88,24 @@ Nous allons créer trois machines virtuelles (VMs), chacune avec des configurati
 1. **Création des trois VMs :**
 - Accédez à l'onglet "Create VM"
 **VM1 :**
-Taille du disque : **5 Go**
-Connexion au réseau : **vmbr1** 
+- Taille du disque : **5 Go**
+- Connexion au réseau : **vmbr1** 
 **VM2 :**
-Taille du disque : **5 Go**
-Connexion au réseau : **vmbr2**
+- Taille du disque : **5 Go**
+- Connexion au réseau : **vmbr2**
 **VM3 (Router) :**
-Taille du disque : **4.5 Go**
-Connexion aux réseaux : **vmbr1 et vmbr2**
+- Taille du disque : **4.5 Go**
+- Connexion aux réseaux : **vmbr1 et vmbr2**
 ![15](https://github.com/user-attachments/assets/a76cf27a-f2dc-4f4c-9519-0b05d8b3f86f)
 2. **Configuration des interfaces réseau :**
 Une fois les VMs créées, vous devez configurer leurs interfaces réseau :
 **VM1 :**
-Accédez à l'onglet Hardware de la **VM1.**
-Ajoutez un adaptateur réseau et connectez le **à vmbr1.**
+- Accédez à l'onglet Hardware de la **VM1.**
+- Ajoutez un adaptateur réseau et connectez le **à vmbr1.**
 **VM2 :**
-Accédez à l'onglet Hardware de la **VM2.**
-Ajoutez un adaptateur réseau et connectez le **à vmbr2.**
+- Accédez à l'onglet Hardware de la **VM2.**
+- Ajoutez un adaptateur réseau et connectez le **à vmbr2.**
 **VM3 (Router) :**
-Accédez à l'onglet Hardware de la **VM3.**
-Ajoutez deux adaptateurs réseau : **le vmbr1 et le vmbr2**
+- Accédez à l'onglet Hardware de la **VM3.**
+- Ajoutez deux adaptateurs réseau : **le vmbr1 et le vmbr2**
 ![16](https://github.com/user-attachments/assets/10dd479e-8e9e-483b-b8e5-65cd
