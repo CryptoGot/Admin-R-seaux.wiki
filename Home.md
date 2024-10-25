@@ -7,7 +7,7 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
 4. [Installation et Connexion à Proxmox](#installation-et-connexion-à-proxmox)
 5. [Configuration du Réseau](#configuration-du-réseau)
 6. [Gestion des Disques avec ZFS](#gestion-des-disques-avec-zfs)
-[Téléchargement de l'image Debian](#teléchargement-de-l'image-debian)
+   - [Téléchargement de l'image Debian](#téléchargement-de-limage-debian)
 7. [Création des Machines Virtuelles](#création-des-machines-virtuelles)
 8. [Mise en place des Firewalls](#mise-en-place-des-firewalls)
 9. [Conclusion](#conclusion)
