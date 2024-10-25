@@ -12,9 +12,11 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
    - [Configuration du Routeur Virtuel](#configuration-du-routeur-virtuel)
 8. [Mise en place des Firewalls](#mise-en-place-des-firewalls)
 9. [Conclusion](#conclusion)
- # Objectifs:
+# Objectifs:
 - **Installer et configurer l'hyperviseur Proxmox** sur un serveur dédié.
 - **Configurer le réseau virtuel** en créant des ponts (Linux Bridges) pour permettre la communication entre les machines virtuelles
 - **Gérer le stockage avec ZFS**, en créant un système de fichiers pour une meilleure gestion et redondance des données.
 - **Créer et configurer des machines virtuelles (VMs)** avec des paramètres réseau spécifiques.
 - **Mettre en place des firewalls** pour sécuriser les échanges entre vos VMs.
+# Installation et Connexion à Proxmox: 
+1. Seconnnectez via un interface web à [ce lien](https://hyp-01.lssystem.be)
