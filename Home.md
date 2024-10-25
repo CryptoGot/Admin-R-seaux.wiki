@@ -19,4 +19,12 @@ Cette documentation a pour objectif de guider l'utilisateur à travers les étap
 - **Créer et configurer des machines virtuelles (VMs)** avec des paramètres réseau spécifiques.
 - **Mettre en place des firewalls** pour sécuriser les échanges entre vos VMs.
 # Installation et Connexion à Proxmox: 
-1. Seconnnectez via un interface web à [ce lien](https://hyp-01.lssystem.be)
+1. Connectez vous via une interface web à [ce lien](https://hyp-01.lssystem.be)
+2. Une fois sur le site, entrez vos identifiants de connexion : nom d’utilisateur **stuGID** et mot de passe **Test1234**. Remplacez GID par le numéro de votre groupe. Vous pourrez changer votre mot de passe une fois connecté.
+3. Lancez l’installation de Proxmox sur le serveur en sélectionnant l'option Install Proxmox VE (graphical).
+4. Sur la page Management Network Configuration : 
+- Management Interface : Sélectionnez l'interface réseau (ex. enp6s18) à utiliser pour gérer le serveur Proxmox.
+- Hostname (FQDN) : Définissez le nom d'hôte (**hyp-stu-GID1.ephec.lab**).
+- IP Address (CIDR) : Attribuez une adresse IP (**172.16.0.GID/24**).
+- Gateway : Saisissez l'adresse IP de la passerelle (**172.16.0.1**).
+- DNS Server : Indiquez l'adresse du serveur DNS (**1.1.1.1**).
