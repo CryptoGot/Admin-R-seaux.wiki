@@ -1,3 +1,5 @@
+# Introduction
+Cette documentation a pour objectif de guider l'utilisateur à travers les étapes d'installation et de configuration de Proxmox Virtual Environment, un hyperviseur de type "bare metal". Proxmox permet de créer, gérer, et administrer des machines virtuelles, ainsi que d'organiser des réseaux virtuels complets à l'aide de Linux Bridges et du système de fichiers ZFS.
 # Table des matières
 1. [Introduction/Table des matières](#Introduction)
 2. [Pré-requis](#pré-requis)
