@@ -64,7 +64,7 @@ Une fois connecté à Proxmox, vous devrez configurer un Linux Bridge pour perme
 5. **Vérification de la configuration du bridge :**
 - Après avoir créé le bridge, vérifiez qu'il est bien actif et configuré avec l'adresse IP correcte
 ![10](https://github.com/user-attachments/assets/20d18991-1abe-4456-8dd8-5759e5a7bc69)
-# Gestion des Disques avec ZFS :
+# Gestion des Disques avec ZFS:
 Pour configurer le stockage de vos VMs en utilisant ZFS 
 1. **Allez dans l'onglet "Disks" -> "ZFS" :**
 - Sélectionnez l'onglet ZFS dans l'interface Proxmox.
@@ -76,7 +76,7 @@ Pour configurer le stockage de vos VMs en utilisant ZFS
 3. **Valider la création :**
 - Cliquez sur Create.
 ![12](https://github.com/user-attachments/assets/cbb02841-614a-4f71-966f-2b9fa140f748)
-## Téléchargement de l'image Debian : 
+## Téléchargement de l'image Debian: 
 1. **Allez dans l'onglet ISO Images**
 2. **Télécharger une image Linux :**
 - Cliquez sur Download from URL et entrez l'URL suivante (https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-12.7.0-amd64-netinst.iso)
@@ -85,7 +85,7 @@ Pour configurer le stockage de vos VMs en utilisant ZFS
 ![14](https://github.com/user-attachments/assets/21e014d2-581c-4c85-a99a-d6d5b505515d)
 # Création des Machines Virtuelles : 
 Nous allons créer trois machines virtuelles (VMs), chacune avec des configurations spécifiques pour se connecter à différents réseaux.
-## **Création des trois VMs :**
+## **Création des trois VMs:**
 - Accédez à l'onglet "Create VM"
 1. **VM1 :**
 - Taille du disque : **5 Go**
@@ -110,4 +110,16 @@ Une fois les VMs créées, vous devez configurer leurs interfaces réseau :
 - Accédez à l'onglet Hardware de la **VM3.**
 - Ajoutez deux adaptateurs réseau : **le vmbr1 et le vmbr2**
 ![16](https://github.com/user-attachments/assets/4f25b832-7787-4b34-981c-c702ca1921b6)
-
+# Mise en place des Firewalls:
+1. **Activer le firewall pour une VM spécifique :**
+- Sélectionnez la VM dans l'interface de Proxmox.
+- Allez dans l'onglet Options.
+- Activez l'option Firewall pour la VM.
+# Conclusion:
+Dans cette documentation, nous avons détaillé les étapes nécessaires à l'installation et à la configuration de Proxmox. Les points principaux abordés incluent :
+1. L'installation et la connexion à Proxmox via une interface web.
+2. La configuration du réseau avec la création de Linux Bridges, permettant aux machines virtuelles de communiquer.
+3. La gestion des disques avec ZFS, en configurant un système de stockage en RAID 1 pour assurer la redondance et la sécurité des données.
+4. La création et la configuration de machines virtuelles.
+5. La mise en place des firewalls.
+Cette documentation vous a guidé à travers la mise en place d'une infrastructure virtuelle fonctionnelle et sécurisée
