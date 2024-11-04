@@ -87,8 +87,9 @@ Une fois la migration terminée, vérifiez que la VM fonctionne correctement sur
 Configuration du Réseau : Assurez-vous que les réseaux utilisés par la VM (LAN, SAN, migration) sont bien configurés sur le nœud de destination pour éviter des interruptions de connexion.
 Stockage Partagé : La VM doit être sur un stockage partagé (comme le SAN) pour que la migration soit possible entre les nœuds.
 Ressources Disponibles : Vérifiez que le nœud de destination dispose de suffisamment de ressources (CPU, RAM) pour accueillir la VM.
+# Conclusion:
 
-
+Cette documentation a permis de voir comment installer et configurer un cluster Proxmox avec un réseau bien structuré, des bridges pour la communication entre hyperviseurs, et un SAN partagé pour le stockage centralisé. Grâce à cette configuration, on peut répartir les charges, migrer les VMs sans interruption, et optimiser l’efficacité de l’infrastructure. Ces bases offrent un environnement virtualisé solide et adaptable, prêt pour des améliorations futures.
 
 
 
