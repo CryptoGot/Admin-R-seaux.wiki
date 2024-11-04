@@ -4,7 +4,6 @@
 2. [Objectifs](#objectifs)
 3. [Installation et Configuration du Second Proxmox](#installation-et-configuration-du-second-proxmox)
 4. [Préparation du Réseau](#préparation-du-réseau)
-   - [Création des Linux Bridges](#création-des-linux-brCluster)
 5. [Création du Cluster](#création-du-cluster)
 6. [Configuration du SAN](#configuration-du-san)
 7. [Validation du Cluster et Migration des VMs](#validation-du-cluster-et-migration-des-vms)
@@ -25,3 +24,16 @@ Comme pour le premier Proxmox, modifiez les repositories pour accéder aux mises
 Attribuez à ce deuxième Proxmox une adresse IP légèrement modifiée par rapport à celle du premier. Par exemple, si l'IP initiale est 172.16.0.1, configurez 172.16.0.201 pour ce second Proxmox.
 # Préparation du Réseau:
 Pour permettre la communication et la migration entre nos deux hyperviseurs, je vais configurer plusieurs interfaces réseau et créer des bridges.
+1. Bridge SAN :
+Créez un bridge nommé san avec l'adresse IP 10.250.HYPID.GID/24.
+Dans le champ Bridge ports, sélectionnez l’interface réseau physique connectée au réseau SAN (par exemple, enp6s20) pour que le bridge puisse accéder au réseau.
+Avant de valider, modifiez le MTU de l'interface enp6s20 et configurez-le à 9000 pour optimiser le transfert de données.
+Si vous avez besoin d'un rappel sur la création d'un bridge, reportez-vous au TP1.
+2. Bridge Migration :
+Créez un bridge appelé migration avec l'adresse IP 10.250.GID.GID/24. Ce bridge sera utilisé pour le réseau de migration des VMs.
+Configurez-le de la même manière que le bridge SAN, mais avec l'IP spécifiée pour la migration.
+Référez-vous au TP1 si nécessaire pour les étapes de configuration.
+3. Bridge LAN :
+Créez un bridge lan sans adresse IP, et activez l’option VLAN aware pour gérer les VLANs si nécessaire.
+Connectez ce bridge au réseau principal (LAN) en utilisant l'interface réseau dédiée.
+Ce bridge permettra aux VMs de communiquer sur le réseau local.
