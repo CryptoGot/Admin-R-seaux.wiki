@@ -51,9 +51,13 @@ Validez la création du cluster.
 Sur le premier hyperviseur, allez dans Datacenter > Cluster et cliquez sur Join Information pour obtenir la commande d'invitation.
 Connectez-vous ensuite au second hyperviseur et accédez à Datacenter > Cluster.
 Utilisez la commande d'invitation pour rejoindre le cluster. Cela permettra au second hyperviseur de se connecter au cluster créé sur le premier.
+![image](https://github.com/user-attachments/assets/69dbd96d-81ef-4cd3-a891-b16624377835)
+
 3. Configuration des Paramètres de Migration :
 Une fois le cluster créé, allez dans Datacenter > Options > Migration Settings.
 Configurez l’utilisation du réseau migration pour les migrations de VMs afin de garantir une utilisation optimale du réseau dédié.
+![image](https://github.com/user-attachments/assets/dd3208e4-08d3-4116-a1e5-6d81945a265f)
+
 # Configuration du SAN:
 Pour partager un espace de stockage entre les hyperviseurs de notre cluster, nous allons configurer un SAN (Storage Area Network) en utilisant un stockage iSCSI et un volume LVM partagé.
 ### Étapes pour configurer le SAN: 
@@ -69,6 +73,8 @@ Sélectionnez le disque iSCSI que vous venez de créer comme Base Volume.
 Donnez un nom au volume LVM (par exemple, Shared-LVM).
 Cochez l'option Shared pour permettre le partage de ce volume entre les hyperviseurs du cluster.
 Cliquez sur Add pour finaliser la création du volume LVM.
+![image](https://github.com/user-attachments/assets/be01785b-f68c-4e97-a5ab-b38acfe7c210)
+
 3. Vérification de la Configuration:
 Une fois le SAN configuré, allez dans la section Storage pour vérifier que le stockage iSCSI et le volume LVM partagé apparaissent bien sur chaque nœud du cluster.
 Assurez-vous que le SAN est accessible depuis chaque hyperviseur, ce qui est essentiel pour la migration des VMs et la gestion des ressources de stockage.
