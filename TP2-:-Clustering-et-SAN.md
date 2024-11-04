@@ -16,3 +16,10 @@ Dans cette documentation, je vais expliquer comment mettre en place un cluster a
 
 # Objectifs: 
 L’objectif de ce TP est de mettre en place un cluster Proxmox avec un stockage partagé via un SAN. Cela permettra de configurer un environnement de haute disponibilité, où les machines virtuelles peuvent migrer entre les hyperviseurs pour assurer la continuité de service en cas de panne. En réalisant ce TP, nous développerons des compétences essentielles en clustering, en gestion de stockage partagé et en migration de VMs.
+
+### Installation de Proxmox :
+Installez Proxmox sur la seconde machine en suivant le même processus que pour le premier hyperviseur (voir Installation et Connexion à Proxmox dans le TP1 pour les détails).
+### Configuration des repositories :
+Comme pour le premier Proxmox, modifiez les repositories pour accéder aux mises à jour de sécurité sans souscription. Les instructions sont également disponibles dans le TP1.
+### Configuration de l’adresse IP :
+Attribuez à ce deuxième Proxmox une adresse IP légèrement modifiée par rapport à celle du premier. Par exemple, si l'IP initiale est 172.16.0.1, configurez 172.16.0.201 pour ce second Proxmox.
