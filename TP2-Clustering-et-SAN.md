@@ -57,7 +57,7 @@ Utilisez la commande d'invitation pour rejoindre le cluster. Cela permettra au s
 
 3. Configuration des Paramètres de Migration :
 Une fois le cluster créé, allez dans Datacenter > Options > Migration Settings.
-Configurez l’utilisation du réseau migration pour les migrations de VMs afin de garantir une utilisation optimale du réseau dédié.
+Configurez l’utilisation du réseau migration pour les migrations de VMs afin de garantir une utilisation optimale du réseau dédié.  
 ![image](https://github.com/user-attachments/assets/dd3208e4-08d3-4116-a1e5-6d81945a265f)
 ![image](https://github.com/user-attachments/assets/1aaea67c-7920-4a7f-a255-47e829b637fc)
 
