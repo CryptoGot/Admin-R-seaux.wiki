@@ -51,9 +51,23 @@ Utilisez la commande d'invitation pour rejoindre le cluster. Cela permettra au s
 3. Configuration des Paramètres de Migration :
 Une fois le cluster créé, allez dans Datacenter > Options > Migration Settings.
 Configurez l’utilisation du réseau migration pour les migrations de VMs afin de garantir une utilisation optimale du réseau dédié.
-
-
-
-
+# Configuration du SAN:
+Pour partager un espace de stockage entre les hyperviseurs de notre cluster, nous allons configurer un SAN (Storage Area Network) en utilisant un stockage iSCSI et un volume LVM partagé.
+### Étapes pour configurer le SAN: 
+1. Ajout du Stockage iSCSI:
+Accédez à Datacenter > Storage > Add > iSCSI depuis l'interface Proxmox.
+Donnez un nom au stockage, par exemple SAN.
+Entrez l'adresse Portal du SAN, qui doit correspondre à l'adresse IP du serveur SAN, par exemple 10.250.HYPID.1.
+Assurez-vous que l'option Nodes est configurée sur All pour que tous les nœuds du cluster aient accès au stockage iSCSI.
+Cliquez sur Add pour ajouter le stockage.
+2. Création d'un Volume LVM Partagé:
+Une fois le stockage iSCSI ajouté, retournez dans Datacenter > Storage > Add > LVM.
+Sélectionnez le disque iSCSI que vous venez de créer comme Base Volume.
+Donnez un nom au volume LVM (par exemple, Shared-LVM).
+Cochez l'option Shared pour permettre le partage de ce volume entre les hyperviseurs du cluster.
+Cliquez sur Add pour finaliser la création du volume LVM.
+3. Vérification de la Configuration:
+Une fois le SAN configuré, allez dans la section Storage pour vérifier que le stockage iSCSI et le volume LVM partagé apparaissent bien sur chaque nœud du cluster.
+Assurez-vous que le SAN est accessible depuis chaque hyperviseur, ce qui est essentiel pour la migration des VMs et la gestion des ressources de stockage.
 
 
