@@ -47,6 +47,8 @@ Cluster > Create Cluster dans l'interface Proxmox du premier hyperviseur.
 Choisissez un nom pour le cluster, par exemple cluster-GID.
 Sélectionnez le bridge migration comme Cluster Network pour utiliser le réseau de migration lors des déplacements de VMs entre les hyperviseurs.
 Validez la création du cluster.
+![image](https://github.com/user-attachments/assets/720a5a7d-1330-439f-94bf-9a73f51b643e)
+
 2. Ajout du Second Hyperviseur au Cluster :
 Sur le premier hyperviseur, allez dans Datacenter > Cluster et cliquez sur Join Information pour obtenir la commande d'invitation.
 Connectez-vous ensuite au second hyperviseur et accédez à Datacenter > Cluster.
@@ -57,6 +59,7 @@ Utilisez la commande d'invitation pour rejoindre le cluster. Cela permettra au s
 Une fois le cluster créé, allez dans Datacenter > Options > Migration Settings.
 Configurez l’utilisation du réseau migration pour les migrations de VMs afin de garantir une utilisation optimale du réseau dédié.
 ![image](https://github.com/user-attachments/assets/dd3208e4-08d3-4116-a1e5-6d81945a265f)
+![image](https://github.com/user-attachments/assets/1aaea67c-7920-4a7f-a255-47e829b637fc)
 
 # Configuration du SAN:
 Pour partager un espace de stockage entre les hyperviseurs de notre cluster, nous allons configurer un SAN (Storage Area Network) en utilisant un stockage iSCSI et un volume LVM partagé.
@@ -80,6 +83,8 @@ Une fois le SAN configuré, allez dans la section Storage pour vérifier que le 
 Assurez-vous que le SAN est accessible depuis chaque hyperviseur, ce qui est essentiel pour la migration des VMs et la gestion des ressources de stockage.
 # Validation du Cluster et Migration des VMs:
 Une fois le SAN configuré et le cluster établi, nous pouvons procéder à la migration des VMs entre les hyperviseurs. Cette fonctionnalité permet de déplacer des VMs d’un nœud à un autre au sein du cluster, tout en maintenant leur état.
+![image](https://github.com/user-attachments/assets/40e5e803-c5f2-44a8-b2c2-ece6fe156956)
+
 ### Étapes pour Migrer une VM:
 1. Accédez à la VM à Migrer :
 Dans l’interface Proxmox, sélectionnez la VM que vous souhaitez migrer.
