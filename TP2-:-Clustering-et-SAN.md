@@ -29,14 +29,17 @@ Créez un bridge nommé san avec l'adresse IP 10.250.HYPID.GID/24.
 Dans le champ Bridge ports, sélectionnez l’interface réseau physique connectée au réseau SAN (par exemple, enp6s20) pour que le bridge puisse accéder au réseau.
 Avant de valider, modifiez le MTU de l'interface enp6s20 et configurez-le à 9000 pour optimiser le transfert de données.
 Si vous avez besoin d'un rappel sur la création d'un bridge, reportez-vous au TP1.
+![image](https://github.com/user-attachments/assets/6bd99201-ffad-4100-b993-59f412241b34)
 2. Bridge Migration :
 Créez un bridge appelé migration avec l'adresse IP 10.250.GID.GID/24. Ce bridge sera utilisé pour le réseau de migration des VMs.
 Configurez-le de la même manière que le bridge SAN, mais avec l'IP spécifiée pour la migration.
 Référez-vous au TP1 si nécessaire pour les étapes de configuration.
+![image](https://github.com/user-attachments/assets/85e0bac1-f3fc-4079-b4e9-2fa99497c0ab)
 3. Bridge LAN :
 Créez un bridge lan sans adresse IP, et activez l’option VLAN aware pour gérer les VLANs si nécessaire.
 Connectez ce bridge au réseau principal (LAN) en utilisant l'interface réseau dédiée.
 Ce bridge permettra aux VMs de communiquer sur le réseau local.
+![image](https://github.com/user-attachments/assets/c213730b-1a28-4557-aa3e-a8c8937b9983)
 # Création du Cluster:
 Pour établir un cluster entre nos deux hyperviseurs, suivez les étapes ci-dessous. Cela permettra la gestion centralisée et la migration des VMs entre les deux nœuds.
 1. Création du Cluster sur le Premier Hyperviseur :
