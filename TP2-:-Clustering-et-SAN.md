@@ -69,5 +69,35 @@ Cliquez sur Add pour finaliser la création du volume LVM.
 3. Vérification de la Configuration:
 Une fois le SAN configuré, allez dans la section Storage pour vérifier que le stockage iSCSI et le volume LVM partagé apparaissent bien sur chaque nœud du cluster.
 Assurez-vous que le SAN est accessible depuis chaque hyperviseur, ce qui est essentiel pour la migration des VMs et la gestion des ressources de stockage.
+# Validation du Cluster et Migration des VMs:
+Une fois le SAN configuré et le cluster établi, nous pouvons procéder à la migration des VMs entre les hyperviseurs. Cette fonctionnalité permet de déplacer des VMs d’un nœud à un autre au sein du cluster, tout en maintenant leur état.
+### Étapes pour Migrer une VM:
+1. Accédez à la VM à Migrer :
+Dans l’interface Proxmox, sélectionnez la VM que vous souhaitez migrer.
+Assurez-vous que cette VM est stockée sur le SAN ou un volume partagé, pour faciliter la migration entre les hyperviseurs.
+2. Lancer la Migration :
+Une fois la VM sélectionnée, cliquez sur More > Migrate dans le menu supérieur.
+Une fenêtre de migration s’affiche. Choisissez le nœud de destination (l’autre hyperviseur) dans le champ Target Node.
+Assurez-vous que l’option Online Migration est cochée si vous souhaitez migrer la VM sans interruption de service (cette option est possible si la VM est compatible).
+Cliquez sur Migrate pour lancer le processus.
+3. Surveillance de la Migration:
+Suivez la progression de la migration dans l’interface Proxmox. La migration peut prendre quelques minutes, en fonction de la taille et de l’activité de la VM.
+Une fois la migration terminée, vérifiez que la VM fonctionne correctement sur le nœud de destination.
+### Points à Vérifier avant une Migration
+Configuration du Réseau : Assurez-vous que les réseaux utilisés par la VM (LAN, SAN, migration) sont bien configurés sur le nœud de destination pour éviter des interruptions de connexion.
+Stockage Partagé : La VM doit être sur un stockage partagé (comme le SAN) pour que la migration soit possible entre les nœuds.
+Ressources Disponibles : Vérifiez que le nœud de destination dispose de suffisamment de ressources (CPU, RAM) pour accueillir la VM.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
