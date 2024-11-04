@@ -37,3 +37,23 @@ Référez-vous au TP1 si nécessaire pour les étapes de configuration.
 Créez un bridge lan sans adresse IP, et activez l’option VLAN aware pour gérer les VLANs si nécessaire.
 Connectez ce bridge au réseau principal (LAN) en utilisant l'interface réseau dédiée.
 Ce bridge permettra aux VMs de communiquer sur le réseau local.
+# Création du Cluster:
+Pour établir un cluster entre nos deux hyperviseurs, suivez les étapes ci-dessous. Cela permettra la gestion centralisée et la migration des VMs entre les deux nœuds.
+1. Création du Cluster sur le Premier Hyperviseur :
+Cluster > Create Cluster dans l'interface Proxmox du premier hyperviseur.
+Choisissez un nom pour le cluster, par exemple cluster-GID.
+Sélectionnez le bridge migration comme Cluster Network pour utiliser le réseau de migration lors des déplacements de VMs entre les hyperviseurs.
+Validez la création du cluster.
+2. Ajout du Second Hyperviseur au Cluster :
+Sur le premier hyperviseur, allez dans Datacenter > Cluster et cliquez sur Join Information pour obtenir la commande d'invitation.
+Connectez-vous ensuite au second hyperviseur et accédez à Datacenter > Cluster.
+Utilisez la commande d'invitation pour rejoindre le cluster. Cela permettra au second hyperviseur de se connecter au cluster créé sur le premier.
+3. Configuration des Paramètres de Migration :
+Une fois le cluster créé, allez dans Datacenter > Options > Migration Settings.
+Configurez l’utilisation du réseau migration pour les migrations de VMs afin de garantir une utilisation optimale du réseau dédié.
+
+
+
+
+
+
