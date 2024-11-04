@@ -23,3 +23,5 @@ Installez Proxmox sur la seconde machine en suivant le même processus que pour 
 Comme pour le premier Proxmox, modifiez les repositories pour accéder aux mises à jour de sécurité sans souscription. Les instructions sont également disponibles dans le TP1.
 ### Configuration de l’adresse IP :
 Attribuez à ce deuxième Proxmox une adresse IP légèrement modifiée par rapport à celle du premier. Par exemple, si l'IP initiale est 172.16.0.1, configurez 172.16.0.201 pour ce second Proxmox.
+# Préparation du Réseau:
+Pour permettre la communication et la migration entre nos deux hyperviseurs, je vais configurer plusieurs interfaces réseau et créer des bridges.
